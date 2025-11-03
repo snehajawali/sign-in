@@ -1,4 +1,4 @@
-package com.plcoding.composegooglesignincleanarchitecture
+package com.example.new2
 
 import android.os.Bundle
 import android.widget.Toast
@@ -22,12 +22,12 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.new2.presentation.profile.ProfileScreen
+import com.example.new2.presentation.sign_in.SignInScreen
+import com.example.new2.presentation.sign_in.SignInViewModel
+import com.example.new2.sign_in.GoogleAuthUiClient
 import com.example.new2.ui.theme.New2Theme
 import com.google.android.gms.auth.api.identity.Identity
-import com.plcoding.composegooglesignincleanarchitecture.presentation.profile.ProfileScreen
-import com.plcoding.composegooglesignincleanarchitecture.presentation.sign_in.GoogleAuthUiClient
-import com.plcoding.composegooglesignincleanarchitecture.presentation.sign_in.SignInScreen
-import com.plcoding.composegooglesignincleanarchitecture.presentation.sign_in.SignInViewModel
 import kotlinx.coroutines.launch
 import kotlin.math.sign
 

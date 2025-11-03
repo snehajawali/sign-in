@@ -1,4 +1,4 @@
-package com.plcoding.composegooglesignincleanarchitecture.presentation.sign_in
+package com.example.new2.presentation.sign_in
 
 data class SignInResult(
     val data: UserData?,

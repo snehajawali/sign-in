@@ -1,4 +1,4 @@
-package com.plcoding.composegooglesignincleanarchitecture.presentation.sign_in
+package com.example.new2.sign_in
 
 import android.content.Context
 import android.content.Intent
@@ -10,6 +10,8 @@ import com.google.firebase.auth.GoogleAuthProvider
 import com.google.firebase.ktx.Firebase
 import com.google.firebase.auth.ktx.auth
 import com.example.new2.R
+import com.example.new2.presentation.sign_in.SignInResult
+import com.example.new2.presentation.sign_in.UserData
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.tasks.await
 

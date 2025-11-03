@@ -1,4 +1,4 @@
-package com.plcoding.composegooglesignincleanarchitecture.presentation.sign_in
+package com.example.new2.presentation.sign_in
 
 import android.widget.Toast
 import androidx.compose.foundation.layout.Box
